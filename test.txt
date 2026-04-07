@@ -1,0 +1,28 @@
+Hi This is for testing purpose
+update will make a list of all the s/w available on the system
+
+git s/w on the system is on 1.4 version
+
+
+upgrade will bring them to the latest version
+
+upgrade the git from 1.4 to 2.4
+update will make a list of all the s/w available on the system
+
+git s/w on the system is on 1.4 version
+
+
+upgrade will bring them to the latest version
+
+upgrade the git from 1.4 to 2.4
+update will make a list of all the s/w available on the system
+
+git s/w on the system is on 1.4 version
+
+
+upgrade will bring them to the latest version
+
+upgrade the git from 1.4 to 2.4
+
+
+this is the last section of the page
